@@ -5,11 +5,9 @@
 ### `MULTIDISCIPLINARY DEVELOPER`
 
 **Software Engineering · Cybersecurity · Reverse Engineering**
-
-[![GitHub](https://img.shields.io/badge/GitHub-alice--d3v-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/alice-d3v)
-[![Profile Views](https://komarev.com/ghpvc/?username=alice-d3v&style=flat-square&color=9D7BFF&label=PROFILE+VIEWS)](https://github.com/alice-d3v)
-
-*Building, breaking, understanding, and creating.*
+<div align="center">
+  <img src="./assets/alice-planet.svg" width="82%" alt="ALICE Digital Chaos" />
+</div>*Building, breaking, understanding, and creating.*
 
 </div>
 
