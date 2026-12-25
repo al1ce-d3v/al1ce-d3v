@@ -4,7 +4,7 @@
 
 <h3>MULTIDISCIPLINARY DEVELOPER</h3>
 
-**Software Engineering · Cybersecurity · Reverse Engineering**
+**Software Engineering · Cybersecurity · Reverse Engineering · Embedded Systems**
 
 [![GitHub](https://img.shields.io/badge/GitHub-alice--d3v-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/alice-d3v)
 [![Profile Views](https://komarev.com/ghpvc/?username=alice-d3v&style=flat-square&color=9D7BFF&label=PROFILE+VIEWS)](https://github.com/alice-d3v)
@@ -19,7 +19,7 @@
 
 I'm a multidisciplinary developer interested in the intersection of software engineering, cybersecurity, reverse engineering, and hardware.
 
-I enjoy understanding how systems work beneath the surface — from application architecture and backend development to binary analysis, network behavior, and embedded systems.
+I enjoy understanding how systems work beneath the surface — from application architecture and backend development to binary analysis, network behavior, microcontrollers, and embedded systems.
 
 My approach is simple: **Understand deeply. Build carefully. Break responsibly.**
 
@@ -122,18 +122,22 @@ I work on understanding application internals, analyzing binaries, investigating
 
 ## `$ hardware_and_embedded`
 
-I also explore the intersection of software and physical systems.
+I enjoy working at the intersection of software and physical systems, developing embedded solutions and exploring hardware-level engineering.
 
 - Embedded Systems Development
+- ESP32 Development & Programming
 - Microcontroller Programming
 - PCB Design — 2-Layer & 4-Layer
 - Digital Logic Design
 - Circuit Design
+- Hardware–Software Integration
 
 **Hardware Toolkit**
 
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![Altium Designer](https://img.shields.io/badge/Altium_Designer-A5915F?style=flat-square&logo=altiumdesigner&logoColor=white)
-![Embedded Systems](https://img.shields.io/badge/Embedded_Systems-00979D?style=flat-square&logo=arduino&logoColor=white)
+![Embedded Development](https://img.shields.io/badge/Embedded_Development-00599C?style=flat-square&logo=c&logoColor=white)
 
 ---
 
@@ -148,6 +152,7 @@ I use my repositories to document experiments, engineering projects, technical i
 - Reverse Engineering
 - Network & Systems
 - Hardware & Embedded Development
+- ESP32 Projects
 
 <div align="center">
 
@@ -161,11 +166,13 @@ I use my repositories to document experiments, engineering projects, technical i
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=alice-d3v&show_icons=true&hide_border=true&bg_color=0D0B18&title_color=B99AFF&icon_color=C7FF5E&text_color=E6E0F5&ring_color=C7FF5E" alt="GitHub Statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=alice-d3v&show_icons=true&hide_border=true&bg_color=0D0B18&title_color=B99AFF&icon_color=C7FF5E&text_color=E6E0F5" alt="GitHub Statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alice-d3v&layout=compact&hide_border=true&bg_color=0D0B18&title_color=B99AFF&text_color=E6E0F5" alt="Top Languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alice-d3v&layout=compact&hide_border=true&bg_color=0D0B18&title_color=B99AFF&text_color=E6E0F5" alt="Top Languages" />
 
-<img width="75%" src="https://streak-stats.demolab.com?user=alice-d3v&hide_border=true&background=0D0B18&ring=C7FF5E&fire=FF7B9C&currStreakLabel=B99AFF&sideLabels=E6E0F5&dates=9993AA" alt="GitHub Streak" />
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com/?user=alice-d3v&hide_border=true&background=0D0B18&ring=C7FF5E&fire=FF7B9C&currStreakLabel=B99AFF&sideLabels=E6E0F5&dates=9993AA" alt="GitHub Streak" />
 
 </div>
 
