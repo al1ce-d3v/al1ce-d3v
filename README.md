@@ -1,347 +1,196 @@
-# ALICE — Software Engineer & Cybersecurity Researcher
+ <div align="center">
 
-<div align="center">
+<img src="./assets/alice-planet.svg" width="82%" alt="ALICE — Digital Chaos" />
 
-<img src="./assets/alice-planet.svg" alt="ALICE Digital Chaos Planet" width="100%" />
+### `MULTIDISCIPLINARY DEVELOPER`
 
-### SOFTWARE ENGINEERING // CYBERSECURITY // REVERSE ENGINEERING // HARDWARE
+**Software Engineering · Cybersecurity · Reverse Engineering**
 
-`BUILDING THE FUTURE. UNDERSTANDING THE SYSTEM.`
+[![GitHub](https://img.shields.io/badge/GitHub-alice--d3v-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/alice-d3v)
+[![Profile Views](https://komarev.com/ghpvc/?username=alice-d3v&style=flat-square&color=9D7BFF&label=PROFILE+VIEWS)](https://github.com/alice-d3v)
 
-[![GitHub](https://img.shields.io/badge/GitHub-alice--d3v-181717?style=for-the-badge&logo=github)](https://github.com/alice-d3v)
+*Building, breaking, understanding, and creating.*
 
 </div>
 
 ---
 
-## 01 / ABOUT ME
+## `$ whoami`
 
-```python
-class Alice:
+I'm a multidisciplinary developer interested in the intersection of software engineering, cybersecurity, reverse engineering, and hardware.
 
-    def __init__(self):
-        self.name = "Alice"
-        self.username = "alice-d3v"
+I enjoy understanding how systems work beneath the surface — from application architecture and backend development to binary analysis, network behavior, and embedded systems.
 
-        self.fields = [
-            "Software Engineering",
-            "Web Development",
-            "Cybersecurity",
-            "Reverse Engineering",
-            "Android Security Research",
-            "Network & Systems",
-            "Hardware Engineering",
-            "Embedded Systems"
-        ]
-
-        self.mindset = "Always Learning"
-
-    def introduce(self):
-        return "Code. Explore. Analyze. Secure. Build."
-
-
-alice = Alice()
-print(alice.introduce())
-```
-
-I'm Alice, a multidisciplinary developer and cybersecurity enthusiast interested in software engineering, reverse engineering, and system security.
-
-I build applications using modern programming technologies, explore Linux and networking environments, analyze software and binary behavior, and work with hardware and embedded systems.
-
-I enjoy understanding how systems work, discovering vulnerabilities, analyzing complex software, and developing practical solutions.
-
-**My philosophy: Build systems. Understand how they work. Discover how they break. Make them better.**
+My approach is simple: **Understand deeply. Build carefully. Break responsibly.**
 
 ---
 
-## 02 / PROGRAMMING LANGUAGES
+## `$ tech_stack`
 
-<div align="center">
+### Software Engineering
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,bash,rust&theme=dark" width="100%" />
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-Basic-DEA584?style=flat-square&logo=rust&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white)
 
-</div>
+**Frameworks & Tools**
 
-| Technology | Area |
-|---|---|
-| Python | Software Development & Automation |
-| JavaScript | Web Development |
-| TypeScript | Application Development |
-| HTML5 | Web Structure |
-| CSS3 | Web Styling |
-| Bash | Linux Shell Scripting |
-| Batch | Windows Scripting |
-| Rust | Systems Programming – Basic Experience |
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
 
----
+**Databases & Development**
 
-## 03 / SOFTWARE & WEB DEVELOPMENT
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,django,fastapi,tailwind,bootstrap,jquery&theme=dark" width="100%" />
-
-</div>
-
-**Frontend Development**
-
-- React
-- Next.js
-- JavaScript & TypeScript
-- HTML5 & CSS3
-- Tailwind CSS
-- Bootstrap
-- jQuery
-- Responsive Web Design
-- UI/UX Implementation
-
-**Backend Development**
-
-- Python Backend Development
-- Django
-- FastAPI
-- Node.js
-- REST API Development
-- Backend Architecture
-- Application Development
-
-**Software Engineering**
-
-- Object-Oriented Programming
-- Application Architecture
-- Automation & Scripting
-- API Integration
-- Debugging & Troubleshooting
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 ---
 
-## 04 / CYBERSECURITY & ETHICAL HACKING
+## `$ cybersecurity`
 
-<div align="center">
-
-![Cybersecurity](https://img.shields.io/badge/CYBERSECURITY-Research-9B72E8?style=for-the-badge)
-![Ethical Hacking](https://img.shields.io/badge/ETHICAL-HACKING-B9FF63?style=for-the-badge)
-
-</div>
-
-**Areas**
+Interested in application security, vulnerability research, security testing, and responsible disclosure.
 
 - Web Application Security
-- Ethical Hacking
-- Vulnerability Assessment
-- Security Research
+- Vulnerability Research & Assessment
 - Penetration Testing Fundamentals
-- Bug Hunting
 - Network Security
-- Android Application Security
-- Responsible Vulnerability Disclosure
+- Android Security Research
+- Bug Hunting & Responsible Disclosure
 
-**Security Tools**
+**Security Toolkit**
 
-<div align="center">
-
-![Nmap](https://img.shields.io/badge/Nmap-005C84?style=flat-square)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square)
-
-</div>
+![Nmap](https://img.shields.io/badge/Nmap-214478?style=flat-square&logo=linux&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white)
 
 ---
 
-## 05 / REVERSE ENGINEERING & BINARY ANALYSIS
+## `$ reverse_engineering`
 
-<div align="center">
+Reverse engineering is one of my core technical interests.
 
-![Reverse Engineering](https://img.shields.io/badge/REVERSE-ENGINEERING-9B72E8?style=for-the-badge)
-![Binary Analysis](https://img.shields.io/badge/BINARY-ANALYSIS-B9FF63?style=for-the-badge)
+I work on understanding application internals, analyzing binaries, investigating runtime behavior, and exploring how software components interact.
 
-</div>
-
-**Technical Areas**
-
-- Android APK Reverse Engineering
+- Android APK Analysis
 - Static & Dynamic Analysis
 - Native Library Analysis
-- ELF Binary Analysis
-- ARM64 Architecture Analysis
-- JNI Investigation
+- ELF & ARM64 Fundamentals
+- JNI & Native Interoperability
+- Runtime Instrumentation
 - Application Behavior Analysis
-- Debugging & Runtime Instrumentation
-- Vulnerability Discovery and Verification
 
-**Reverse Engineering Tools**
+**Reverse Engineering Toolkit**
 
-<div align="center">
-
-![Ghidra](https://img.shields.io/badge/Ghidra-Analysis-8B5CF6?style=flat-square)
-![IDA Pro](https://img.shields.io/badge/IDA_Pro-Disassembler-FF6B35?style=flat-square)
-![Frida](https://img.shields.io/badge/Frida-Dynamic_Instrumentation-EA4B71?style=flat-square)
-![Radare2](https://img.shields.io/badge/Radare2-Binary_Analysis-00A98F?style=flat-square)
-![JADX](https://img.shields.io/badge/JADX-Android_Analysis-4B8BBE?style=flat-square)
-![Apktool](https://img.shields.io/badge/Apktool-APK_Analysis-6C757D?style=flat-square)
-
-</div>
+![Ghidra](https://img.shields.io/badge/Ghidra-CC0000?style=flat-square&logoColor=white)
+![IDA](https://img.shields.io/badge/IDA_Pro-252525?style=flat-square&logoColor=white)
+![Frida](https://img.shields.io/badge/Frida-4B9CD3?style=flat-square&logoColor=white)
+![Radare2](https://img.shields.io/badge/Radare2-222222?style=flat-square&logoColor=white)
+![JADX](https://img.shields.io/badge/JADX-7B68EE?style=flat-square&logoColor=white)
+![Apktool](https://img.shields.io/badge/Apktool-333333?style=flat-square&logoColor=white)
 
 ---
 
-## 06 / LINUX, SYSTEMS & NETWORKING
+## `$ networks_and_systems`
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=linux,windows,bash&theme=dark" />
-
-</div>
-
-**Operating Systems & Administration**
-
-- Linux Administration
+- TCP/IP & Network Protocols
+- Network Configuration & Troubleshooting
+- Linux System Administration
 - Windows Server Administration
-- Linux Command Line
-- Bash Scripting
-- Windows Batch Scripting
-- Server Configuration
-- System Troubleshooting
+- Network Security & Traffic Analysis
+- Server and Infrastructure Fundamentals
 
-**Networking**
+**Networking Knowledge**
 
-- TCP/IP Fundamentals
-- Network Configuration
-- Network Troubleshooting
-- Network Protocols
-- Network Security
-- Traffic Analysis
-- Network Scanning
-- Cisco Networking Concepts
-
-**Training & Knowledge**
-
-- CompTIA Network+ Training
-- Cisco CCNA Training
-- CCNP-Level Networking Knowledge
+- CompTIA Network+ — Training
+- CCNA — Training
+- CCNP-level networking knowledge
 
 ---
 
-## 07 / HARDWARE & EMBEDDED SYSTEMS
+## `$ hardware_and_embedded`
 
-<div align="center">
+I also explore the intersection of software and physical systems.
 
-![Altium Designer](https://img.shields.io/badge/Altium_Designer-PCB_Design-A5915F?style=for-the-badge)
-![Embedded Systems](https://img.shields.io/badge/Embedded_Systems-Engineering-00A98F?style=for-the-badge)
-
-</div>
-
-**Hardware Engineering**
-
-- PCB Design
-- 2-Layer PCB Design
-- 4-Layer PCB Design
+- Embedded Systems Development
+- Microcontroller Programming
+- PCB Design — 2-Layer & 4-Layer
 - Digital Logic Design
-- Digital Circuit Design
-- Electronic Circuit Design
+- Circuit Design
 
-**Embedded Systems**
+**Hardware Toolkit**
 
-- Microcontroller Development
-- Embedded Programming
-- Hardware–Software Integration
-- Microcontroller-Based Projects
-- Embedded System Troubleshooting
-
-**Design Tool**
-
-- Altium Designer
+![Altium Designer](https://img.shields.io/badge/Altium_Designer-A5915F?style=flat-square&logo=altiumdesigner&logoColor=white)
+![Embedded](https://img.shields.io/badge/Embedded_Systems-00979D?style=flat-square&logo=arduino&logoColor=white)
 
 ---
 
-## 08 / DATABASES & DEVELOPMENT TOOLS
+## `$ featured_projects`
 
-<div align="center">
+I use my repositories to document experiments, engineering projects, technical investigations, and research.
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,git,github,vscode&theme=dark" />
+Some areas I focus on:
 
-</div>
-
-- MySQL
-- PostgreSQL
-- SQLite
-- SQL & Relational Databases
-- Database Management
-- Git
-- GitHub
-- VS Code
-- Version Control
-- Development Environments
-
----
-
-## 09 / CURRENT INTERESTS
-
-<div align="center">
-
-![Learning](https://img.shields.io/badge/STATUS-ALWAYS_LEARNING-B9FF63?style=for-the-badge)
-
-</div>
-
-- Advanced Python
-- Full-Stack Development
-- Software Engineering
-- Reverse Engineering
+- Software & Backend Engineering
 - Android Security Research
-- Binary & Native Library Analysis
-- Web Application Security
-- Vulnerability Research
-- Linux Systems
-- Network Security
-- Embedded Systems
-- Hardware Engineering
-- Automation & Scripting
+- Reverse Engineering
+- Network & Systems
+- Hardware & Embedded Development
 
----
-
-## 10 / GITHUB ANALYTICS
+Explore my repositories:
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=alice-d3v&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=050505&title_color=B9FF63&icon_color=9B72E8&text_color=FFFFFF" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alice-d3v&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=050505&title_color=B9FF63&text_color=FFFFFF" />
-
-<img width="75%" src="https://streak-stats.demolab.com?user=alice-d3v&theme=dark&hide_border=true&background=050505&ring=B9FF63&fire=9B72E8&currStreakLabel=B9FF63" />
+[![Repositories](https://img.shields.io/badge/Explore-My_Repositories-9D7BFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alice-d3v?tab=repositories)
 
 </div>
 
 ---
 
-## 11 / PHILOSOPHY
+## `$ github_stats`
 
 <div align="center">
 
-### Understand how things work.
-### Learn how they break.
-### Build something better.
-### Make it secure.
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=alice-d3v&show_icons=true&hide_border=true&bg_color=0D0B18&title_color=B99AFF&icon_color=C7FF5E&text_color=E6E0F5&ring_color=C7FF5E" alt="GitHub statistics" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alice-d3v&layout=compact&hide_border=true&bg_color=0D0B18&title_color=B99AFF&text_color=E6E0F5" alt="Top languages" />
+
+<img width="75%" src="https://streak-stats.demolab.com?user=alice-d3v&hide_border=true&background=0D0B18&ring=C7FF5E&fire=FF7B9C&currStreakLabel=B99AFF&sideLabels=E6E0F5&dates=9993AA" alt="GitHub streak" />
 
 </div>
 
 ---
 
-## 12 / CONNECT
+## `$ connect`
 
 <div align="center">
+
+**Have an interesting idea, technical challenge, or collaboration in mind?**
+
+Let's build something meaningful.
 
 [![GitHub](https://img.shields.io/badge/GitHub-alice--d3v-181717?style=for-the-badge&logo=github)](https://github.com/alice-d3v)
 
-`alice-d3v`
-
 </div>
 
 ---
 
 <div align="center">
 
-![ALICE](https://img.shields.io/badge/ALICE-SYSTEM_ONLINE-B9FF63?style=for-the-badge)
+`ALICE / DIGITAL CHAOS`
 
-**ALICE © 2026 — CODE • SECURITY • ENGINEERING • INNOVATION**
+*Curiosity is the exploit. Knowledge is the power.*
 
 </div>
