@@ -1,13 +1,15 @@
  <div align="center">
 
-<img src="./assets/alice-planet.svg" width="82%" alt="ALICE — Digital Chaos" />
+<img src="./alice-planet.svg" width="82%" alt="ALICE — Digital Chaos" />
 
-### `MULTIDISCIPLINARY DEVELOPER`
+<h3>MULTIDISCIPLINARY DEVELOPER</h3>
 
 **Software Engineering · Cybersecurity · Reverse Engineering**
-<div align="center">
-  <img src="./assets/alice-planet.svg" width="82%" alt="ALICE Digital Chaos" />
-</div>*Building, breaking, understanding, and creating.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-alice--d3v-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/alice-d3v)
+[![Profile Views](https://komarev.com/ghpvc/?username=alice-d3v&style=flat-square&color=9D7BFF&label=PROFILE+VIEWS)](https://github.com/alice-d3v)
+
+*Building, breaking, understanding, and creating.*
 
 </div>
 
@@ -42,7 +44,7 @@ My approach is simple: **Understand deeply. Build carefully. Break responsibly.*
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
 
@@ -93,7 +95,7 @@ I work on understanding application internals, analyzing binaries, investigating
 **Reverse Engineering Toolkit**
 
 ![Ghidra](https://img.shields.io/badge/Ghidra-CC0000?style=flat-square&logoColor=white)
-![IDA](https://img.shields.io/badge/IDA_Pro-252525?style=flat-square&logoColor=white)
+![IDA Pro](https://img.shields.io/badge/IDA_Pro-252525?style=flat-square&logoColor=white)
 ![Frida](https://img.shields.io/badge/Frida-4B9CD3?style=flat-square&logoColor=white)
 ![Radare2](https://img.shields.io/badge/Radare2-222222?style=flat-square&logoColor=white)
 ![JADX](https://img.shields.io/badge/JADX-7B68EE?style=flat-square&logoColor=white)
@@ -114,7 +116,7 @@ I work on understanding application internals, analyzing binaries, investigating
 
 - CompTIA Network+ — Training
 - CCNA — Training
-- CCNP-level networking knowledge
+- CCNP-level Networking Knowledge
 
 ---
 
@@ -131,7 +133,7 @@ I also explore the intersection of software and physical systems.
 **Hardware Toolkit**
 
 ![Altium Designer](https://img.shields.io/badge/Altium_Designer-A5915F?style=flat-square&logo=altiumdesigner&logoColor=white)
-![Embedded](https://img.shields.io/badge/Embedded_Systems-00979D?style=flat-square&logo=arduino&logoColor=white)
+![Embedded Systems](https://img.shields.io/badge/Embedded_Systems-00979D?style=flat-square&logo=arduino&logoColor=white)
 
 ---
 
@@ -139,7 +141,7 @@ I also explore the intersection of software and physical systems.
 
 I use my repositories to document experiments, engineering projects, technical investigations, and research.
 
-Some areas I focus on:
+**Areas of Interest**
 
 - Software & Backend Engineering
 - Android Security Research
@@ -147,11 +149,9 @@ Some areas I focus on:
 - Network & Systems
 - Hardware & Embedded Development
 
-Explore my repositories:
-
 <div align="center">
 
-[![Repositories](https://img.shields.io/badge/Explore-My_Repositories-9D7BFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alice-d3v?tab=repositories)
+[![Explore Repositories](https://img.shields.io/badge/Explore-My_Repositories-9D7BFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alice-d3v?tab=repositories)
 
 </div>
 
@@ -161,11 +161,11 @@ Explore my repositories:
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=alice-d3v&show_icons=true&hide_border=true&bg_color=0D0B18&title_color=B99AFF&icon_color=C7FF5E&text_color=E6E0F5&ring_color=C7FF5E" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=alice-d3v&show_icons=true&hide_border=true&bg_color=0D0B18&title_color=B99AFF&icon_color=C7FF5E&text_color=E6E0F5&ring_color=C7FF5E" alt="GitHub Statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alice-d3v&layout=compact&hide_border=true&bg_color=0D0B18&title_color=B99AFF&text_color=E6E0F5" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alice-d3v&layout=compact&hide_border=true&bg_color=0D0B18&title_color=B99AFF&text_color=E6E0F5" alt="Top Languages" />
 
-<img width="75%" src="https://streak-stats.demolab.com?user=alice-d3v&hide_border=true&background=0D0B18&ring=C7FF5E&fire=FF7B9C&currStreakLabel=B99AFF&sideLabels=E6E0F5&dates=9993AA" alt="GitHub streak" />
+<img width="75%" src="https://streak-stats.demolab.com?user=alice-d3v&hide_border=true&background=0D0B18&ring=C7FF5E&fire=FF7B9C&currStreakLabel=B99AFF&sideLabels=E6E0F5&dates=9993AA" alt="GitHub Streak" />
 
 </div>
 
@@ -179,7 +179,7 @@ Explore my repositories:
 
 Let's build something meaningful.
 
-[![GitHub](https://img.shields.io/badge/GitHub-alice--d3v-181717?style=for-the-badge&logo=github)](https://github.com/alice-d3v)
+[![GitHub](https://img.shields.io/badge/GitHub-alice--d3v-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alice-d3v)
 
 </div>
 
