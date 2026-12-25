@@ -1,0 +1,40 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1">
+    <stop stop-color="#090713"></stop>
+    <stop offset="1" stop-color="#24133e"></stop>
+  </linearGradient>
+  <radialGradient id="planet" cx="30%" cy="25%">
+    <stop stop-color="#e0ceff"></stop>
+    <stop offset=".45" stop-color="#9868e5"></stop>
+    <stop offset="1" stop-color="#24103f"></stop>
+  </radialGradient>
+  <linearGradient id="ring">
+    <stop stop-color="#b9ff63"></stop>
+    <stop offset=".5" stop-color="#b98cff"></stop>
+    <stop offset="1" stop-color="#ff85c8"></stop>
+  </linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="7"></feGaussianBlur></filter>
+</defs>
+<rect width="1000" height="420" rx="22" fill="url(#bg)"></rect>
+<g fill="#fff" opacity=".65">
+  <circle cx="80" cy="80" r="2"></circle><circle cx="210" cy="310" r="1.5"></circle>
+  <circle cx="430" cy="75" r="1.5"></circle><circle cx="890" cy="70" r="2"></circle>
+  <circle cx="940" cy="320" r="1.5"></circle><circle cx="550" cy="360" r="1"></circle>
+</g>
+<g transform="translate(650 205)">
+  <ellipse rx="250" ry="76" transform="rotate(-20)" fill="none" stroke="#b9ff63" stroke-width="15" opacity=".25" filter="url(#glow)"></ellipse>
+  <ellipse rx="250" ry="76" transform="rotate(-20)" fill="none" stroke="url(#ring)" stroke-width="11"></ellipse>
+  <circle r="126" fill="url(#planet)"></circle>
+  <path d="M-110 -35 Q0 -90 110 -20 M-120 25 Q0 -15 120 45 M-75 85 Q0 55 80 90" fill="none" stroke="#e5d7ff" stroke-width="7" opacity=".15"></path>
+  <path d="M-225 65 A250 76 -20 0 0 220 -65" fill="none" stroke="#e9dfff" stroke-width="4"></path>
+</g>
+<g font-family="Arial,sans-serif">
+  <text x="65" y="175" font-size="66" font-weight="bold" fill="#ffffff" letter-spacing="5">ALICE</text>
+  <text x="70" y="218" font-size="21" fill="#b9ff63" letter-spacing="7">DIGITAL CHAOS</text>
+  <path d="M70 244 H360" stroke="#9b72e8" stroke-width="2"></path>
+  <text x="70" y="285" font-size="15" fill="#ded5ee" letter-spacing="2">SOFTWARE / SECURITY</text>
+  <text x="70" y="315" font-size="15" fill="#ded5ee" letter-spacing="2">REVERSE / ENGINEERING</text>
+</g>
+</svg>
